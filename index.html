@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>✨ My Smart Event Planner ✨</h1>
+
+    <div class="card">
+      <h2>Add New Event</h2>
+      <div class="form">
+        <input type="text" id="title" placeholder="Event Title">
+        <input type="date" id="date">
+        <input type="time" id="time">
+        <button id="addEvent">Add</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Filter Events</h2>
+      <div class="filter">
+        <input type="date" id="filterDate">
+        <button id="filterBtn">Filter</button>
+        <button id="showAll">Show All</button>
+      </div>
+    </div>
+
+    <div class="calendar-card">
+      <h2>📌 Upcoming Events</h2>
+      <div id="eventList"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
